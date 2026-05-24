@@ -1,0 +1,25 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// WxOat – ISA Outside Air Temperature at altitude.
+//
+// Returns the standard ISA (International Standard Atmosphere) temperature
+// at a given altitude.  Useful for checking whether actual OAT is above
+// or below ISA, and for density-altitude calculations.
+//
+// Parameters:
+//   ALT – Altitude (pressure altitude) [ft]
+//
+// Returns: ISA temperature [°C]
+//
+// Formula:
+//   Below tropopause (ALT ≤ 36 089 ft):
+//     OAT_ISA = 15 − (ALT / 1 000) × 2      lapse rate 2 °C / 1 000 ft
+//   At and above tropopause (ALT > 36 089 ft):
+//     OAT_ISA = −56.5 °C  (isothermal stratosphere)
+EXPORT WxOat(ALT)
+BEGIN
+  IF ALT > 36089 THEN
+    RETURN -56.5;
+  END;
+  RETURN 15 - (ALT / 1000) * 2;
+END;

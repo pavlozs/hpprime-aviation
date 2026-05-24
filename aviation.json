@@ -1,0 +1,24 @@
+{
+  "output": "build/aviation.hpprgm",
+  "programs": [
+    "src/nav/NavTas.ppl",
+    "src/nav/NavWca.ppl",
+    "src/nav/NavWind.ppl",
+    "src/nav/NavFuel.ppl",
+    "src/nav/NavTopD.ppl",
+    "src/conv/ConvUsgalToL.ppl",
+    "src/conv/ConvLToUsgal.ppl",
+    "src/conv/ConvAvgasLToKg.ppl",
+    "src/conv/ConvAvgasUsgalToKg.ppl",
+    "src/conv/ConvFtToM.ppl",
+    "src/conv/ConvMToFt.ppl",
+    "src/conv/ConvNmToKm.ppl",
+    "src/conv/ConvKmToNm.ppl",
+    "src/conv/ConvKtToKmh.ppl",
+    "src/conv/ConvKmhToKt.ppl",
+    "src/conv/ConvHpaToInhg.ppl",
+    "src/conv/ConvInhgToHpa.ppl",
+    "src/wx/WxDa.ppl",
+    "src/wx/WxOat.ppl"
+  ]
+}

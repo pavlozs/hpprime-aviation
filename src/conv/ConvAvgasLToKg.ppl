@@ -1,0 +1,16 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvAvgasLToKg – Litres of 100LL avgas to kilograms.
+//
+// Parameters:
+//   L – volume of 100LL avgas [L]
+//
+// Returns: mass [kg]
+//
+// Density used: 0.720 kg/L at +15 °C (ISA sea-level standard).
+// Actual density varies between 0.695 and 0.750 kg/L depending on
+// temperature and batch; 0.720 is the standard planning value.
+EXPORT ConvAvgasLToKg(L)
+BEGIN
+  RETURN L * 0.720;
+END;

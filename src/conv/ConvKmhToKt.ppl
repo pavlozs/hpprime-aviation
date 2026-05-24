@@ -1,0 +1,14 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvKmhToKt – Kilometres per hour to knots.
+//
+// Parameters:
+//   KMH – speed [km/h]
+//
+// Returns: speed [kt]
+//
+// Conversion: 1 kt = 1.852 km/h  (exact, by definition)
+EXPORT ConvKmhToKt(KMH)
+BEGIN
+  RETURN KMH / 1.852;
+END;

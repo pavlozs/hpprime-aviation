@@ -1,0 +1,15 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvAvgasUsgalToKg – US gallons of 100LL avgas to kilograms.
+//
+// Parameters:
+//   USGAL – volume of 100LL avgas [US gal]
+//
+// Returns: mass [kg]
+//
+// Derived from: 1 US gal = 3.785 411 784 L, density 0.720 kg/L
+//   → 1 US gal ≈ 2.726 kg
+EXPORT ConvAvgasUsgalToKg(USGAL)
+BEGIN
+  RETURN USGAL * 3.785411784 * 0.720;
+END;

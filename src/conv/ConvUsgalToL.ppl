@@ -1,0 +1,14 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvUsgalToL – US gallons to litres.
+//
+// Parameters:
+//   USGAL – volume [US gal]
+//
+// Returns: volume [L]
+//
+// Conversion: 1 US gal = 3.785 411 784 L  (exact, by definition)
+EXPORT ConvUsgalToL(USGAL)
+BEGIN
+  RETURN USGAL * 3.785411784;
+END;

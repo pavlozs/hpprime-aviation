@@ -1,0 +1,18 @@
+# Windows
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
+
+# HP Prime Connectivity Kit
+*.hpappdir
+
+# Build output – intermediate files ignored, but the compiled binary is tracked
+# so users can load it directly without running a build step.
+build/*
+!build/aviation.hpprgm
+
+# Editor
+.vscode/
+*.swp

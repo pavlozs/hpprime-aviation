@@ -1,0 +1,26 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// WxDa – Density Altitude.
+//
+// Density Altitude is the pressure altitude corrected for non-standard
+// temperature.  It determines aircraft performance: a high DA means
+// the air is less dense, so engines produce less power, wings generate
+// less lift, and take-off / climb performance is reduced.
+//
+// Parameters:
+//   PA  – Pressure Altitude  [ft]  (altimeter set to 1013.25 hPa / 29.92 inHg)
+//   OAT – Outside Air Temperature at PA [°C]
+//
+// Returns: Density Altitude [ft]
+//
+// Formula (FAA approximation, accurate within ~100 ft below FL200):
+//   OAT_ISA = 15 − (PA / 1 000) × 2     [°C]   ISA temperature at PA
+//   ΔT      = OAT − OAT_ISA             [°C]   temperature deviation from ISA
+//   DA      = PA + 120 × ΔT             [ft]
+EXPORT WxDa(PA, OAT)
+BEGIN
+  LOCAL oat_isa, dT;
+  oat_isa := 15 - (PA / 1000) * 2;
+  dT      := OAT - oat_isa;
+  RETURN PA + 120 * dT;
+END;

@@ -1,0 +1,15 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvInhgToHpa – Inches of mercury to hectopascals (QNH conversion).
+//
+// Parameters:
+//   INHG – pressure [inHg]
+//
+// Returns: pressure [hPa]
+//
+// Conversion: 1 inHg = 33.863 886 666... hPa  (standard atmosphere definition)
+// Standard QNH values: 29.921 inHg = 1013.25 hPa
+EXPORT ConvInhgToHpa(INHG)
+BEGIN
+  RETURN INHG * 33.86389;
+END;

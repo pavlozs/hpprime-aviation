@@ -1,0 +1,14 @@
+#pragma mode( separator(.,;) integer(h32) )
+
+// ConvMToFt – Metres to feet.
+//
+// Parameters:
+//   M – length or altitude [m]
+//
+// Returns: length or altitude [ft]
+//
+// Conversion: 1 ft = 0.3048 m  (exact, by definition)
+EXPORT ConvMToFt(M)
+BEGIN
+  RETURN M / 0.3048;
+END;
